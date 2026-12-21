@@ -1,5 +1,5 @@
 # Reseau
-Ce répertoire contient de projet Java que j'ai eu l'occasion de réaliser en Java dans le cadre de mon module Réseau en Master.
+Ce répertoire contient deux projets Java que j'ai eu l'occasion de réaliser dans le cadre de mon module Réseau en Master.
 
 Le premier projet consiste en un logiciel capable de résoudre des additions en réseau.
 Le logiciel (client) est développé en Java. Son but est d'échanger des trames définies suivant un protocole (voir ci-dessous) afin de réaliser des additions.
